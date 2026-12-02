@@ -5,7 +5,7 @@ description: 紙の本と漫画の蔵書を管理し、シリーズごとに抜�
 ---
 # 本棚（hondana）
 
-紙の漫画・書籍の蔵書を管理する iOS アプリ（Android 版は準備中）。Flutter 製。企画・設計・実装から App Store への申請までを個人で担当しています。
+紙の漫画・書籍の蔵書を管理する iOS アプリ。Flutter 製。企画・設計・実装から App Store への申請までを個人で担当しています。
 
 ---
 
@@ -50,7 +50,7 @@ description: 紙の本と漫画の蔵書を管理し、シリーズごとに抜�
 | バックアップ | JSON（file_picker / share_plus） |
 | バーコード読取 | mobile_scanner |
 | 課金 | in_app_purchase |
-| 対応 OS | iOS 17.6 以降（App Store で公開中）<br>Android 7.0 以降（準備中） |
+| 対応 OS | iOS 17.6 以降（App Store で公開中） |
 
 ---
 
@@ -111,7 +111,7 @@ description: 紙の本と漫画の蔵書を管理し、シリーズごとに抜�
 
 個人開発（1名）。要件定義・画面設計・実装・テストに加え、ストア掲載文言、プライバシーポリシー・利用規約・特定商取引法に基づく表記のドラフト作成まで担当しています。
 
-iOS 版は2026年10月に App Store で公開しました（[App Store で見る](https://apps.apple.com/jp/app/id6822526220)）。Android 版は、Google Play の登録に必要な D-U-N-S 番号（企業識別番号）が11月に届き、署名の設定とリリースビルドの確認までは済んでいます。いまは Google Play Console の組織アカウント登録（本人確認）の結果待ちです。
+iOS 版は2026年10月に App Store で公開しました（[App Store で見る](https://apps.apple.com/jp/app/id6822526220)）。コードは Flutter で共通にしてあり、Android 向けも署名の設定、リリースビルド、実機での購入と復元の確認まで済ませましたが、ストアには出していません。
 
 ---
 
