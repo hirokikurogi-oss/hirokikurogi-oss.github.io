@@ -83,7 +83,11 @@ h4 { font-size: 18px; line-height: 1.5; }
 .hero-text { display: flex; flex-direction: column; gap: 28px; }
 .hero h1 { font-size: clamp(30px, 4.6vw, 54px); line-height: 1.35; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance; }
 .lead { max-width: 34em; color: var(--ink-2); }
-.spec { align-self: end; border: 1px solid var(--ink); background: var(--paper); font-size: 14px; }
+.hero-side { align-self: end; display: flex; flex-direction: column; gap: 28px; }
+.hero-side .meta { margin-bottom: 10px; }
+.hero-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; max-width: 380px; }
+.hero-shots img { display: block; width: 100%; border: 1px solid var(--ink); background: var(--tint); }
+.spec { border: 1px solid var(--ink); background: var(--paper); font-size: 14px; }
 .spec > div { display: grid; grid-template-columns: minmax(96px, 140px) 1fr; border-bottom: 1px solid var(--ink); }
 .spec > div:last-child { border-bottom: 0; }
 .spec dt { padding: 14px 16px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; border-right: 1px solid var(--ink); }
@@ -134,14 +138,17 @@ h4 { font-size: 18px; line-height: 1.5; }
 .case .result { font-weight: 500; }
 
 /* 個人開発 */
-.works { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); gap: 24px; }
-.work-main { padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 0; }
+.works { display: grid; grid-template-columns: 1fr; gap: 24px; }
+.work-main { padding: 0; display: grid; grid-template-columns: 1fr; gap: 0; }
+@media (min-width: 720px) {
+  .work-main { grid-template-columns: minmax(0, 5fr) minmax(0, 4fr); }
+}
 .work-text { padding: 28px; display: flex; flex-direction: column; gap: 12px; }
 .work-text .more { font-weight: 500; }
 .work-text .mono-s + .more { margin-top: auto; }
 .shots { display: flex; align-items: flex-start; gap: 12px; padding: 24px; background: var(--tint); border-left: 1px solid var(--ink); justify-content: center; }
-.shots img { width: 46%; max-width: 150px; border: 1px solid var(--ink); }
-@media (max-width: 600px) {
+.shots img { width: 46%; max-width: 200px; border: 1px solid var(--ink); }
+@media (max-width: 719px) {
   .shots { border-left: 0; border-top: 1px solid var(--ink); }
 }
 

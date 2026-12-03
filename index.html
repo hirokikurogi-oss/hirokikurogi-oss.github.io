@@ -17,6 +17,15 @@ layout: default
       {%- endif %}
     </div>
   </div>
+  <div class="hero-side">
+    <div>
+      <p class="meta">WORKS ／ App Store で公開中</p>
+      <div class="hero-shots">
+        <a href="#works"><img src="{{ '/assets/screenshots/01_shelf.png' | relative_url }}" alt="本棚アプリの一覧画面" width="414" height="900"></a>
+        <a href="#works"><img src="{{ '/assets/screenshots/taikyo_02_compare.png' | relative_url }}" alt="退去ノートの、入居時と退去時の比較画面" width="414" height="900"></a>
+        <a href="#works"><img src="{{ '/assets/screenshots/iryohi_01_home.png' | relative_url }}" alt="医療費と交通費のメモの、年の合計の画面" width="414" height="900"></a>
+      </div>
+    </div>
   <dl class="spec">
     <div><dt>STATUS</dt><dd class="status">
       {%- if site.availability == 'open' -%}
@@ -31,6 +40,7 @@ layout: default
     <div><dt>ARTICLES</dt><dd>Zenn で技術記事を公開</dd></div>
     <div><dt>BASE</dt><dd>九州・フルリモート</dd></div>
   </dl>
+  </div>
 </section>
 
 <section class="section" id="engineer">
@@ -54,47 +64,6 @@ layout: default
       <p class="num">03</p>
       <h3>要件定義からチームのリードまで</h3>
       <p>要件定義・設計から評価まで一続きで担当。PL として進捗・品質・工数の管理と顧客折衝をしてきました。</p>
-    </div>
-  </div>
-
-  <div class="two-col">
-    <div class="stack">
-      <h3>スキル</h3>
-      <table class="skills">
-        <thead><tr><th scope="col">LANGUAGE</th><th scope="col">YEARS</th></tr></thead>
-        <tbody>
-        {%- for l in site.data.skills.languages %}
-          {%- assign w = l.years | times: 100.0 | divided_by: max | round: 1 %}
-          <tr>
-            <th scope="row">{{ l.name }}</th>
-            <td><div class="bar-row"><div class="bar" aria-hidden="true"><div style="width: {{ w }}%"></div></div><span>{{ l.years }}年</span></div></td>
-          </tr>
-        {%- endfor %}
-        </tbody>
-      </table>
-      <div class="tools">
-        {%- for g in site.data.skills.tools %}
-        <div>
-          <p>{{ g.group }}</p>
-          <ul>{% for t in g.items %}<li>{{ t }}</li>{% endfor %}</ul>
-        </div>
-        {%- endfor %}
-      </div>
-    </div>
-
-    <div class="stack">
-      <h3>業務実績</h3>
-      {%- for c in site.data.cases %}
-      <article class="card case">
-        <p class="meta">{{ c.meta }}</p>
-        <h4>{{ c.title }}</h4>
-        <dl>
-          <dt>課題</dt><dd>{{ c.problem }}</dd>
-          <dt>対応</dt><dd>{{ c.action }}</dd>
-          <dt>結果</dt><dd class="result">{{ c.result }}</dd>
-        </dl>
-      </article>
-      {%- endfor %}
     </div>
   </div>
 
@@ -143,12 +112,48 @@ layout: default
           <img src="{{ '/assets/screenshots/iryohi_02_edit.png' | relative_url }}" alt="病院代を入力する画面。保存して次へ進める" width="414" height="900" loading="lazy">
         </div>
       </article>
-      <article class="card">
-        <p class="meta">個人利用</p>
-        <h4>novel_tts_reader</h4>
-        <p class="muted">Web 上の小説を取得して解析し、読み上げで続けて再生するアプリ。</p>
-        <p class="mono-s">Flutter · flutter_tts · HTML パース</p>
+    </div>
+    <p class="note">ほかに、Web 上の小説を取得して読み上げる個人利用のアプリ（novel_tts_reader、Flutter）も作っています。</p>
+  </div>
+
+  <div class="two-col">
+    <div class="stack">
+      <h3>スキル</h3>
+      <table class="skills">
+        <thead><tr><th scope="col">LANGUAGE</th><th scope="col">YEARS</th></tr></thead>
+        <tbody>
+        {%- for l in site.data.skills.languages %}
+          {%- assign w = l.years | times: 100.0 | divided_by: max | round: 1 %}
+          <tr>
+            <th scope="row">{{ l.name }}</th>
+            <td><div class="bar-row"><div class="bar" aria-hidden="true"><div style="width: {{ w }}%"></div></div><span>{{ l.years }}年</span></div></td>
+          </tr>
+        {%- endfor %}
+        </tbody>
+      </table>
+      <div class="tools">
+        {%- for g in site.data.skills.tools %}
+        <div>
+          <p>{{ g.group }}</p>
+          <ul>{% for t in g.items %}<li>{{ t }}</li>{% endfor %}</ul>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+
+    <div class="stack">
+      <h3>業務実績</h3>
+      {%- for c in site.data.cases %}
+      <article class="card case">
+        <p class="meta">{{ c.meta }}</p>
+        <h4>{{ c.title }}</h4>
+        <dl>
+          <dt>課題</dt><dd>{{ c.problem }}</dd>
+          <dt>対応</dt><dd>{{ c.action }}</dd>
+          <dt>結果</dt><dd class="result">{{ c.result }}</dd>
+        </dl>
       </article>
+      {%- endfor %}
     </div>
   </div>
 </section>
