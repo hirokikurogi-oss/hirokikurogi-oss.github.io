@@ -1,7 +1,6 @@
 ---
 layout: default
 ---
-{%- assign max = site.skill_scale_years | times: 1.0 -%}
 <section class="hero" id="top">
   <div class="hero-text">
     <p class="eyebrow">KUROGI HIROKI / 黒木 広季</p>
@@ -123,10 +122,9 @@ layout: default
         <thead><tr><th scope="col">LANGUAGE</th><th scope="col">YEARS</th></tr></thead>
         <tbody>
         {%- for l in site.data.skills.languages %}
-          {%- assign w = l.years | times: 100.0 | divided_by: max | round: 1 %}
           <tr>
             <th scope="row">{{ l.name }}</th>
-            <td><div class="bar-row"><div class="bar" aria-hidden="true"><div style="width: {{ w }}%"></div></div><span>{{ l.years }}年</span></div></td>
+            <td>{% if l.years %}{{ l.years }}年{% else %}{{ l.note }}{% endif %}</td>
           </tr>
         {%- endfor %}
         </tbody>
