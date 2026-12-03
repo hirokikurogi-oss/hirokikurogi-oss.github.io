@@ -52,6 +52,8 @@ h1, h2, h3, h4, .lead, .lead-l { word-break: auto-phrase; }
   padding: 28px 0 40px; border-top: 1px solid var(--ink);
   font-family: var(--mono); font-size: 12px;
 }
+.footer-links { display: flex; gap: 8px 24px; flex-wrap: wrap; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 32px; }
 
 /* 共通部品 */
 .eyebrow, .label { font-family: var(--mono); font-size: 13px; letter-spacing: 0.12em; color: var(--accent); }
@@ -199,3 +201,36 @@ h4 { font-size: 18px; line-height: 1.5; }
   .prose table:has(img) th, .prose table:has(img) td { min-width: 160px; }
 }
 .prose .back { font-family: var(--mono); font-size: 13px; }
+
+/* キーボード操作・動きを減らす設定 */
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+
+/* ダークモード（OS の設定に従う） */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #121315;
+    --paper: #1B1D20;
+    --ink: #ECECE8;
+    --ink-2: #B5B7BB;
+    --rule: #3A3D42;
+    --track: #2A2D31;
+    --tint: #1F2124;
+    --accent: #5AAEFF;
+  }
+  /* ロゴは濃い色を明るく反転し、青は色相を戻す */
+  .brand img { filter: invert(1) hue-rotate(180deg); }
+  .btn-primary:hover { color: #0B0C0E; }
+  .hero-shots img, .shots img, .prose img { border-color: var(--rule); }
+}
+
+/* スマホ：ヘッダーを低くし、最初の画面で本文が見えるようにする */
+@media (max-width: 600px) {
+  .site-header { padding: 12px 0 4px; gap: 0 16px; }
+  .site-header nav { gap: 0 18px; }
+  .hero { padding: 40px 0 56px; gap: 36px; }
+  .prose { padding: 40px 0 72px; }
+}
