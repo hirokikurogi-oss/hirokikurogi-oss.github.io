@@ -184,5 +184,18 @@ h4 { font-size: 18px; line-height: 1.5; }
 .prose th, .prose td { border: 1px solid var(--rule); padding: 8px 12px; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .prose th { background: var(--tint); font-weight: 500; }
 .prose code { font-family: var(--mono); font-size: 0.9em; background: var(--tint); padding: 1px 5px; }
-.prose img { border: 1px solid var(--ink); width: 100%; max-width: 200px; }
+/* 事例ページの目次 */
+.prose .toc { border: 1px solid var(--ink); background: var(--paper); padding: 16px 20px 4px; margin: 0 0 8px; }
+.prose .toc p { margin: 0 0 8px; font-family: var(--mono); font-size: 12px; letter-spacing: .08em; }
+.prose .toc ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11em, 1fr)); gap: 4px 20px; }
+.prose .toc li { margin: 0 0 8px; font-size: 15px; }
+.prose .toc a { text-decoration: none; }
+.prose .toc a:hover { text-decoration: underline; }
+.prose img { border: 1px solid var(--ink); width: 100%; max-width: 220px; }
+@media (min-width: 900px) { .prose img { max-width: 240px; } }
+@media (max-width: 600px) {
+  /* スクリーンショットの表は横にスクロールさせ、画像を潰さない */
+  .prose table:has(img) { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; table-layout: auto; }
+  .prose table:has(img) th, .prose table:has(img) td { min-width: 160px; }
+}
 .prose .back { font-family: var(--mono); font-size: 13px; }

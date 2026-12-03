@@ -7,6 +7,18 @@ description: 賃貸の入居時と退去時の部屋を、日付つきの写真�
 
 賃貸の入居時と退去時の部屋を、日付つきの写真で記録する iOS アプリ。Flutter 製。企画・設計・実装から App Store への申請までを個人で担当しています。日本に加えて、米国・英国・カナダ・オーストラリアの App Store でも配信しています。
 
+
+{::options toc_levels="2" /}
+
+<nav class="toc" aria-label="目次" markdown="1">
+
+**目次**
+
+* 目次
+{:toc}
+
+</nav>
+
 ---
 
 ## 何を解決するアプリか

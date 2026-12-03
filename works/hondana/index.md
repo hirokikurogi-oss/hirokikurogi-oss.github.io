@@ -7,6 +7,18 @@ description: 紙の本と漫画の蔵書を管理し、シリーズごとに抜�
 
 紙の漫画・書籍の蔵書を管理する iOS アプリ。Flutter 製。企画・設計・実装から App Store への申請までを個人で担当しています。
 
+
+{::options toc_levels="2" /}
+
+<nav class="toc" aria-label="目次" markdown="1">
+
+**目次**
+
+* 目次
+{:toc}
+
+</nav>
+
 ---
 
 ## 何を解決するアプリか
