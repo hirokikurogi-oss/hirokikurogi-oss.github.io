@@ -166,8 +166,9 @@ layout: default
   <p class="lead-l">個人開発のアプリ（本棚・退去ノート・医療費と交通費のメモ）で実装して確かめたことを、Zenn に書いています。</p>
   {%- if site.data.articles.size > 0 %}
   <div class="articles">
-    {%- for a in site.data.articles %}
-    <a class="card article" href="https://zenn.dev/{{ site.zenn }}/articles/{{ a.slug }}"><span class="meta">ZENN</span><span>{{ a.title }}</span></a>
+    {%- assign recent_first = site.data.articles | reverse %}
+    {%- for a in recent_first %}
+    <a class="article" href="https://zenn.dev/{{ site.zenn }}/articles/{{ a.slug }}"><span class="meta">{{ a.tag }}</span><span>{{ a.title }}</span></a>
     {%- endfor %}
   </div>
   {%- endif %}

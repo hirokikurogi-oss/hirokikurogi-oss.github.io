@@ -156,9 +156,17 @@ h4 { font-size: 18px; line-height: 1.5; }
 .rules { padding: 0; list-style: none; border-top: 1px solid var(--ink); }
 .rules li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
 .rules li:last-child { border-bottom: 1px solid var(--ink); }
-.articles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
-.article { text-decoration: none; min-height: 120px; gap: 8px; font-weight: 500; }
-.article .meta { font-weight: 400; }
+.articles { display: flex; flex-direction: column; border-top: 1px solid var(--ink); }
+.article {
+  display: grid; grid-template-columns: 11em 1fr; gap: 4px 24px; align-items: baseline;
+  padding: 16px 8px; border-bottom: 1px solid var(--rule); text-decoration: none; font-weight: 500;
+}
+.article:last-child { border-bottom: 1px solid var(--ink); }
+.article:hover { background: var(--paper); }
+.article .meta { font-weight: 400; color: var(--accent); }
+@media (max-width: 600px) {
+  .article { grid-template-columns: 1fr; padding: 14px 0; }
+}
 
 /* プロフィール・お問い合わせ */
 .kv { display: grid; grid-template-columns: 120px 1fr; gap: 8px 16px; font-size: 15px; }

@@ -1,21 +1,37 @@
-# 技術記事（Zenn）。slug は Zenn の記事 URL の末尾。公開済みの記事だけ載せる
+# 技術記事（Zenn）。slug は Zenn の記事 URL の末尾。公開済みの記事だけ載せる。tag は一覧に出す短い分類。新しい記事を下に足す（トップでは新しい順に表示）
 - slug: openbd-google-books-isbn-lookup
+  tag: 書誌 API
   title: openBD と Google Books で ISBN から書誌を引く。series はシリーズ名ではなかった
 - slug: guess-volume-from-book-title
+  tag: 正規表現・テスト
   title: 本のタイトルから巻数を取り出す正規表現を、表記ゆれのテストで固める
 - slug: sqflite-migration-test-old-schema
+  tag: SQLite・テスト
   title: sqflite のマイグレーションを、古いスキーマの DB を実際に作ってテストする
 - slug: flutter-in-app-purchase-non-consumable
+  tag: アプリ内課金
   title: Flutter の in_app_purchase で買い切りの Pro を作る。iOS の復元は購入が無いと何も流れてこない
 - slug: mobile-scanner-isbn-barcode
+  tag: バーコード
   title: mobile_scanner で本の ISBN を読む。裏表紙の2段バーコードは両方 EAN-13 だった
 - slug: app-store-connect-screenshot-size
+  tag: App Store Connect
   title: App Store Connect のスクリーンショットが「サイズが無効です」で弾かれた。必須の枠は 6.9 インチではなかった
 - slug: series-subtitle-in-parentheses
+  tag: 正規表現・テスト
   title: 「ハイキュー!! 1 (日向と影山)」がシリーズにまとまらなかった。巻数のあとの括弧つき副題を正規表現で拾う
 - slug: amivoice-profilewords-flutter
+  tag: 音声認識
   title: AmiVoice API で「ハイキュー」が「配給」になった。ユーザー辞書で直した（Flutter）
 - slug: xlsx-shuukei-form-archive-vs-excel
+  tag: xlsx の書き出し
   title: 国税庁の医療費集計フォームを excel パッケージで書き換えたら、合計の式と固定ペインが消えた（Flutter）
 - slug: reuse-common-parts-third-app
+  tag: 設計・共通部品
   title: 3本目のアプリを、2本目の共通部品で作った。そのまま使えたもの、直したもの、作り直したもの（Flutter）
+- slug: receipt-ocr-vision-parse-flutter
+  tag: OCR・Vision
+  title: 領収書の写真から金額・日付・支払先を取り出す。iOS の Vision が返す行を Dart で読み解く（Flutter）
+- slug: flutter-release-only-crash-r8-mlkit
+  tag: Android・R8
+  title: release ビルドだけバーコード画面が落ちた。R8 が ML Kit のコンストラクタを消していた（Flutter）
