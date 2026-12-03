@@ -139,7 +139,7 @@ h4 { font-size: 18px; line-height: 1.5; }
 .work-text { padding: 28px; display: flex; flex-direction: column; gap: 12px; }
 .work-text .more { font-weight: 500; }
 .work-text .mono-s + .more { margin-top: auto; }
-.shots { display: flex; gap: 12px; padding: 24px; background: var(--tint); border-left: 1px solid var(--ink); justify-content: center; }
+.shots { display: flex; align-items: flex-start; gap: 12px; padding: 24px; background: var(--tint); border-left: 1px solid var(--ink); justify-content: center; }
 .shots img { width: 46%; max-width: 150px; border: 1px solid var(--ink); }
 @media (max-width: 600px) {
   .shots { border-left: 0; border-top: 1px solid var(--ink); }
