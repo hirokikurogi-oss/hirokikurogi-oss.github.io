@@ -4,12 +4,12 @@
 
 ## 本棚（hondana）
 
-App Store に登録した画像（`~/Documents/Claude/hondana-screenshots/upload_1206x2622/`、架空の書名と自作の表紙）を 828×1800 に縮小したもの（2026-10-27 に差し替え）。
+App Store に登録した画像（`~/Documents/Claude/hondana-screenshots/upload_1206x2622/`、架空の書名と自作の表紙）を 828×1800 に縮小したもの（2026-10-27 に差し替え）。1.0.5 で画面が変わったシリーズ詳細だけ、2026-12-04 に 1.0.5 の素の画面へ差し替えた。統計の画面（1.0.5 の `06_stats.png`）は事例ページの表が3列のため載せていない。
 
 | ファイル名 | 内容 | 元のファイル |
 |---|---|---|
 | `01_shelf.png` | 本棚（表紙グリッド） | `01_shelf.png` |
-| `03_series.png` | シリーズ詳細（抜け巻の表示） | `03_series_detail.png` |
+| `03_series.png` | シリーズ詳細（抜け巻の表示と巻の帯） | `~/Documents/Claude/hondana-screenshots/raw_1.0.5/iphone/03_series_detail.png`（1.0.5 の素の画面、1206×2622 を縮小。公開中の 1.0.5 のストア3枚目と同じ画面。2026-12-04 更新） |
 | `04_detail.png` | 書籍詳細 | `04_book_detail.png` |
 
 ## 退去ノート
@@ -28,7 +28,7 @@ App Store に登録した画像（`~/Documents/Claude/taikyo_note/docs/screensho
 
 | ファイル名 | 内容 | 元のファイル |
 |---|---|---|
-| `iryohi_01_home.png` | 年の合計と内訳（所得と「10万円または所得の5％」の目安つき） | `03_home.png`（タグ `v1.2.0-build6` 時点。公開中の 1.2.0 と同じ画面。1.3.0 のグラフ入りホームは公開後に差し替える。2026-12-03 更新） |
+| `iryohi_01_home.png` | 年の合計と月ごとの支払（月ごとの棒グラフ、人別・区分別の内訳、所得と「10万円または所得の5％」の目安つき） | `03_home.png`（ブランチ `feat/v1.3-home-graph`、2026-12-02 撮影のグラフ入りホーム。公開中の 1.3.0 のストア3枚目と同じ画面。2026-12-04 更新） |
 | `iryohi_02_edit.png` | 病院代と交通費の入力 | 2026-11-14 に撮り直し（`iryohi_memo/tool/demo/demo_main.dart` のデモデータ、iPhone 17 Pro のシミュレータ、1206×2622 を縮小）。ストア用の `01_edit.png` は上部が切れているため使わない |
 | `iryohi_03_export.png` | 集計フォームへの書き出し | `02_export.png` |
 
