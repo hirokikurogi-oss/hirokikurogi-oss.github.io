@@ -233,4 +233,11 @@ h4 { font-size: 18px; line-height: 1.5; }
   .site-header nav { gap: 0 18px; }
   .hero { padding: 40px 0 56px; gap: 36px; }
   .prose { padding: 40px 0 72px; }
+  /* 目次は2列にして、本文までの距離を詰める */
+  .prose .toc ul { grid-template-columns: 1fr 1fr; gap: 0 12px; }
+  .prose .toc li { margin: 0; font-size: 14px; }
+  .prose .toc a { display: inline-block; padding: 6px 0; }
+  /* 個人開発のカードは画像を小さくして、下の業務実績まで届きやすくする */
+  .shots { padding: 16px; }
+  .shots img { width: 40%; }
 }

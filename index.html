@@ -5,7 +5,7 @@ layout: default
   <div class="hero-text">
     <p class="eyebrow">KUROGI HIROKI / 黒木 広季</p>
     <h1>ソフトウェア開発16年。<br>設計から実装、チームのリードまで。</h1>
-    <p class="lead">プリンタドライバから業務システム、モバイルアプリまで、受託開発と自社製品開発に携わってきました。直近の4年は、カメラと連携する iOS / Android アプリの開発で、プロジェクトリーダー（PL）の1人を務めました。iOS / Android アプリを中心に、業務委託で開発をお受けしています。</p>
+    <p class="lead">プリンタドライバから業務システム、モバイルアプリまで、受託開発と自社製品開発に携わってきました。直近の4年は、カメラと連携する iOS / Android アプリの開発で、プロジェクトリーダー（PL）の1人を務めました。{% if site.availability == 'open' %}iOS / Android アプリを中心に、業務委託で開発をお受けしています。{% else %}iOS / Android アプリを中心に開発してきました。{% endif %}</p>
     <div class="actions">
       {%- if site.availability == 'open' %}
       <a class="btn btn-primary" href="#contact">開発のご相談</a>
@@ -52,7 +52,7 @@ layout: default
     <div>
       <p class="num">01</p>
       <h3>iOS / Android アプリの開発</h3>
-      <p>Kotlin・Jetpack Compose、Swift・SwiftUI での新規開発とエンハンス。Flutter は個人開発でアプリを3本作っています。</p>
+      <p>Kotlin・Jetpack Compose、Swift・SwiftUI での新規開発とエンハンス。Flutter は個人開発でアプリを作り、App Store で公開しています。</p>
     </div>
     <div>
       <p class="num">02</p>
@@ -68,12 +68,13 @@ layout: default
 
   <div class="stack" id="works">
     <h3>個人開発</h3>
+    <p class="muted">どれも iOS 版を App Store で公開中です。企画から実装、ストア申請まで1人で担当しています。</p>
     <div class="works">
       <article class="card work-main">
         <div class="work-text">
-          <p class="num">iOS 版を App Store で公開中</p>
+          <p class="num">蔵書管理・バーコード読み取り</p>
           <h4>本棚（hondana）</h4>
-          <p class="muted">紙の本や漫画をバーコードで登録し、シリーズごとに抜けている巻を見つける蔵書管理アプリ。設計から実装まで1人で担当しました。</p>
+          <p class="muted">紙の本や漫画をバーコードで登録し、シリーズごとに抜けている巻を見つける蔵書管理アプリ。</p>
           <p class="mono-s">Flutter · SQLite · in_app_purchase</p>
           <a class="more" href="{{ '/works/hondana/' | relative_url }}">設計の詳細を見る</a>
           <a class="more" href="https://apps.apple.com/jp/app/id6822526220">App Store で見る</a>
@@ -85,9 +86,9 @@ layout: default
       </article>
       <article class="card work-main">
         <div class="work-text">
-          <p class="num">iOS 版を App Store で公開中</p>
+          <p class="num">住まいの写真記録・海外配信あり</p>
           <h4>退去ノート</h4>
-          <p class="muted">賃貸の入居時と退去時の部屋を、日付つきの写真で記録するアプリ。同じ箇所の入居時と退去時を見比べる画面と、PDF への書き出しを備えています。日本のほか、米・英・加・豪の App Store でも配信しています。企画から実装、ストア申請まで1人で担当しました。</p>
+          <p class="muted">賃貸の入居時と退去時の部屋を、日付つきの写真で記録するアプリ。同じ箇所の入居時と退去時を見比べる画面と、PDF への書き出しを備えています。日本のほか、米・英・加・豪の App Store でも配信しています。</p>
           <p class="mono-s">Flutter · SQLite · camera · pdf · in_app_purchase</p>
           <a class="more" href="{{ '/works/taikyo-note/' | relative_url }}">設計の詳細を見る</a>
           <a class="more" href="https://apps.apple.com/jp/app/id6826449528">App Store で見る</a>
@@ -99,9 +100,9 @@ layout: default
       </article>
       <article class="card work-main">
         <div class="work-text">
-          <p class="num">iOS 版を App Store で公開中</p>
+          <p class="num">確定申告の医療費控除</p>
           <h4>医療費と交通費のメモ</h4>
-          <p class="muted">通院のたびに病院代と交通費を記録し、確定申告の医療費控除で使う、国税庁が公開している医療費集計フォームの形で書き出すアプリ。書き出しは無料です。企画から実装、ストア申請まで1人で担当しました。</p>
+          <p class="muted">通院のたびに病院代と交通費を記録し、確定申告の医療費控除で使う、国税庁が公開している医療費集計フォームの形で書き出すアプリ。書き出しは無料です。</p>
           <p class="mono-s">Flutter · SQLite · xlsx · pdf · in_app_purchase</p>
           <a class="more" href="{{ '/works/iryohi-memo/' | relative_url }}">設計の詳細を見る</a>
           <a class="more" href="https://apps.apple.com/jp/app/id6833320619">App Store で見る</a>
