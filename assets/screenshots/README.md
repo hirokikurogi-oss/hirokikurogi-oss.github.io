@@ -1,6 +1,6 @@
 # スクリーンショット配置場所
 
-`index.html`、`works/hondana/index.md`、`works/taikyo-note/index.md`、`works/iryohi-memo/index.md` が参照するファイル。
+`index.html`、`works/hondana/index.md`、`works/taikyo-note/index.md`、`works/iryohi-memo/index.md`、`works/plain-bp/index.md` が参照するファイル。
 
 ## 本棚（hondana）
 
@@ -31,6 +31,16 @@ App Store に登録した画像（`~/Documents/Claude/taikyo_note/docs/screensho
 | `iryohi_01_home.png` | 年の合計と月ごとの支払（月ごとの棒グラフ、人別・区分別の内訳、所得と「10万円または所得の5％」の目安つき） | `03_home.png`（ブランチ `feat/v1.3-home-graph`、2026-12-02 撮影のグラフ入りホーム。公開中の 1.3.0 のストア3枚目と同じ画面。2026-12-04 更新） |
 | `iryohi_02_edit.png` | 病院代と交通費の入力 | 2026-11-14 に撮り直し（`iryohi_memo/tool/demo/demo_main.dart` のデモデータ、iPhone 17 Pro のシミュレータ、1206×2622 を縮小）。ストア用の `01_edit.png` は上部が切れているため使わない |
 | `iryohi_03_export.png` | 集計フォームへの書き出し | `02_export.png` |
+
+## 家庭血圧ノート（Plain BP）
+
+`~/Documents/Claude/plain_bp/docs/screenshots/raw/ja/`（見出しなしの素の画面）を縮小したもの。架空のデータ。公開版 1.0 の画面（2026-12-07 追加）。
+
+| ファイル名 | 内容 | 元のファイル |
+|---|---|---|
+| `bp_01_home.png` | 朝・夜の平均とグラフ（414×900） | `03_family.png`（PDF と同じ人・期間） |
+| `bp_02_pdf.png` | 医師に見せる PDF の1ページ目（紙の比率のまま 414×586） | `02_pdf.png` |
+| `bp_03_entry.png` | 記録の追加（414×900、`works/plain-bp` のみ） | `04_entry.png` |
 
 ## 配置ルール
 
