@@ -1,6 +1,6 @@
 # スクリーンショット配置場所
 
-`index.html`、`works/hondana/index.md`、`works/taikyo-note/index.md`、`works/iryohi-memo/index.md`、`works/plain-bp/index.md` が参照するファイル。
+`index.html`、`works/hondana/index.md`、`works/taikyo-note/index.md`、`works/iryohi-memo/index.md`、`works/plain-bp/index.md`、`works/uriagecho/index.md` が参照するファイル。
 
 ## 本棚（hondana）
 
@@ -41,6 +41,16 @@ App Store に登録した画像（`~/Documents/Claude/taikyo_note/docs/screensho
 | `bp_01_home.png` | 朝・夜の平均とグラフ（414×900） | `03_family.png`（PDF と同じ人・期間） |
 | `bp_02_pdf.png` | 医師に見せる PDF の1ページ目（紙の比率のまま 414×586） | `02_pdf.png` |
 | `bp_03_entry.png` | 記録の追加（414×900、`works/plain-bp` のみ） | `04_entry.png` |
+
+## アプリ売上帳
+
+`~/Documents/Claude/uriagecho/docs/screenshots/raw/`（見出しなしの素の画面、ストア画像と同じ撮影）を 414×900 に縮小したもの。架空のアプリと金額のサンプルデータ。公開版 1.0 の画面（2026-12-09 追加）。
+
+| ファイル名 | 内容 | 元のファイル |
+|---|---|---|
+| `uriage_01_home.png` | 年間の受取額と月別の棒グラフ | `01_home.png` |
+| `uriage_02_month.png` | 入金を入れると海外分が出る月の詳細 | `02_month.png` |
+| `uriage_03_settings.png` | 勘定科目・税区分・発生日の決め方の設定（`works/uriagecho` のみ） | `04_settings.png` |
 
 ## 配置ルール
 

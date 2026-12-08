@@ -126,6 +126,20 @@ layout: default
           <img src="{{ '/assets/screenshots/bp_02_pdf.png' | relative_url }}" alt="医師に見せる PDF の1ページ目" width="414" height="586" loading="lazy">
         </div>
       </article>
+      <article class="card work-main">
+        <div class="work-text">
+          <p class="num">会計・App Store Connect API 連携</p>
+          <h4>アプリ売上帳</h4>
+          <p class="muted">App Store の財務レポートと通帳の入金額から、freee会計の取引インポート用 CSV を作るアプリ。API の秘密鍵は端末の Keychain に、入金の記録は端末内に保存し、開発者のサーバーは持ちません。</p>
+          <p class="mono-s">Flutter · SQLite · App Store Connect API · Keychain</p>
+          <a class="more" href="{{ '/works/uriagecho/' | relative_url }}">設計の詳細を見る</a>
+          <a class="more" href="https://apps.apple.com/jp/app/id6841456515">App Store で見る</a>
+        </div>
+        <div class="shots">
+          <img src="{{ '/assets/screenshots/uriage_01_home.png' | relative_url }}" alt="年間の受取額と月別の棒グラフの画面（サンプルデータ）" width="414" height="900" loading="lazy">
+          <img src="{{ '/assets/screenshots/uriage_02_month.png' | relative_url }}" alt="入金額を入れると海外分が出る月の詳細画面" width="414" height="900" loading="lazy">
+        </div>
+      </article>
     </div>
     <p class="note">ほかに、Web 上の小説を取得して読み上げる個人利用のアプリ（novel_tts_reader、Flutter）も作っています。</p>
   </div>
