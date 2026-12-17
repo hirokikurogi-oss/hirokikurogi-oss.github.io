@@ -196,9 +196,8 @@ h4 { font-size: 18px; line-height: 1.5; }
 .prose img { border: 1px solid var(--ink); width: 100%; max-width: 220px; }
 @media (min-width: 900px) { .prose img { max-width: 240px; } }
 @media (max-width: 600px) {
-  /* スクリーンショットの表は横にスクロールさせ、画像を潰さない */
-  .prose table:has(img) { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; table-layout: auto; }
-  .prose table:has(img) th, .prose table:has(img) td { min-width: 160px; }
+  /* スクリーンショットの表は、3枚が画面内に収まるように余白と見出しを詰める */
+  .prose table:has(img) th, .prose table:has(img) td { padding: 6px 4px; font-size: 12px; line-height: 1.5; }
 }
 .prose .back { font-family: var(--mono); font-size: 13px; }
 

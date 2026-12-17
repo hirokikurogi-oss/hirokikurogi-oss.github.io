@@ -39,7 +39,7 @@
   tag: iPhone Duo・画面幅
   title: Flutter アプリを iPhone Duo に対応させた。閉じた状態でボタンが右端の表示に隠れていた
 - slug: flutter-bulk-add-duplicate-confirm
-  tag: sqflite・二重登録
+  tag: SQLite・二重登録
   title: 「まとめて追加」が同じ記録を2件作っていた。保存前に確認を足す（Flutter・sqflite）
 - slug: app-store-connect-finance-reports-api-dart
   tag: App Store Connect API
