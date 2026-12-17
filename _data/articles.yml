@@ -35,3 +35,12 @@
 - slug: flutter-release-only-crash-r8-mlkit
   tag: Android・R8
   title: release ビルドだけバーコード画面が落ちた。R8 が ML Kit のコンストラクタを消していた（Flutter）
+- slug: flutter-iphone-duo-readable-width
+  tag: iPhone Duo・画面幅
+  title: Flutter アプリを iPhone Duo に対応させた。閉じた状態でボタンが右端の表示に隠れていた
+- slug: flutter-bulk-add-duplicate-confirm
+  tag: sqflite・二重登録
+  title: 「まとめて追加」が同じ記録を2件作っていた。保存前に確認を足す（Flutter・sqflite）
+- slug: app-store-connect-finance-reports-api-dart
+  tag: App Store Connect API
+  title: App Store Connect の財務レポートを API で取る。売上なしもベンダー番号の誤りも、同じ 404 だった（Dart）
